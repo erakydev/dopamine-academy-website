@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://kit.fontawesome.com/b6a802f688.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="" type="image/x-icon"/>
+    <title>DOPAMINE</title>
+</head>
+<body>
+
+<header>
+    <a href="#DOPAMINE" class="logo">
+        <img src="thenext.png" alt="Logo" class="op">
+    </a>
+    <nav class="navigation">
+        <a href="#AboutDopamine">About Dopamine</a>
+        <a href="#Memorys">Pictures</a>
+        <a href="#Contact">Contact Us</a>
+    </nav>
+    <button class="hamburger">
+        <div class="bar"></div>
+    </button>
+</header>
+
+<nav class="mobile-nav">
+    <a href="#AboutDopamine" class="mobile-navB">About Dopamine</a>
+    <a href="#Memorys" class="mobile-navB">Pictures</a>
+    <a href="#Contact" class="mobile-navB">Contact Us</a>
+</nav>
+
+<section class="main" id="DOPAMINE">
+    <div>
+        <h2>Welcome to <br><span>DOPAMINE Website</span></h2>
+        <h3>The best Parkour🤸 and Skate⛸️<br> Experience</h3>
+    </div>
+</section>
+
+<section class="AboutMe" id="AboutDopamine">
+
+        <p class="aboutMe-p">
+            <span class="title">About DOPAMINE</span><br>
+            Dopamine The best Parkour🤸 and Skate⛸️ Training Journey.
+        Our Location:<a target=”_blank” href="https://maps.app.goo.gl/1ZUMW73SCvnQPkDYA">Click</a>
+        </p>
+</section>
+<br>
+<br>
+<br>
+<br>
+<br>
+<div class="container" id="Memorys">
+    <div class="GameCard">
+        <div class="gameImage">
+            <img src="244991747_421800826120836_4860341663407976518_n.jpg" alt="Game 1">
+        </div>
+    </div>
+    <div class="GameCard">
+        <div class="gameImage">
+            <img src="448072741_18030495827045314_3972993594830703428_n.jpg" alt="Game 2">
+        </div>
+    </div>
+    <div class="GameCard">
+        <div class="gameImage">
+            <img src="447819238_18030495818045314_6997789093390368700_n.jpg" alt="Game 3">
+        </div>
+    </div>
+    <div class="GameCard">
+        <div class="gameImage">
+            <img src="277216012_366249608844013_6145456467859152322_n.jpg" alt="Game 4">
+        </div>
+    </div>
+</div>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+
+<section class="Contact" id="Contact">
+    <h2 class="title"> Contact Us </h2>
+    <div class="content">
+        <div class="C-Card">
+            <div class="gameInfo">
+                <strong class="Contact-title">
+                    <span>dopamineacademy@gmail.com </span>
+                </strong>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <p class="footer-title">Copyrights @ <span>dopamineacademy</span></p>
+    <div class="social-icons">
+<a target="_blank" href="https://www.facebook.com/Dopamineacademy" class="Icon"><i class="fa-brands fa-facebook"></i>
+</footer>
+
+<script>
+const menu_btn = document.querySelector('.hamburger');
+const mobile_menu = document.querySelector('.mobile-nav');
+
+menu_btn.addEventListener('click', function () {
+    this.classList.toggle('is-active'); // Toggle 'is-active' on the button itself
+    mobile_menu.classList.toggle('is-active'); // Toggle 'is-active' on the mobile-nav
+});
+
+</script>
+
+</body>
+</html>
